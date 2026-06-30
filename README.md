@@ -1,6 +1,6 @@
 # Hello GitHub 👋
 
-Hi! My name is Shelly.
+Hi! My name is Ayushi.
 
 This is my first GitHub repository.
 
